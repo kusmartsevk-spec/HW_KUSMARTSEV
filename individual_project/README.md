@@ -30,6 +30,6 @@ python individual_project/predict.py --usage 60 --reactive 25
 - `predict.py` — демонстрация применения модели;
 - `REPORT.md` — постановка, данные, метод, сравнение, ошибки и выводы;
 - `results/` — метрики, графики и модель;
-- `presentation.pptx` — презентация для защиты.
+- [Презентация для защиты](presentation.pptx).
 
 Источник данных: V E, S., Shin, C., & Cho, Y. (2021). *Steel Industry Energy Consumption*. UCI Machine Learning Repository. DOI: [10.24432/C52G8C](https://doi.org/10.24432/C52G8C). Код и текст анализа подготовлены для данного проекта с помощью OpenAI Codex; сторонний программный код не копировался.
