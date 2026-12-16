@@ -1,0 +1,143 @@
+{
+  "data_checks": {
+    "observations": 35040,
+    "start": "2018-01-01 00:00:00",
+    "end": "2018-12-31 23:45:00",
+    "missing_required_values": 0,
+    "duplicate_rows": 0,
+    "duplicate_timestamps": 0,
+    "negative_feature_values": 0,
+    "irregular_15min_intervals": 0,
+    "zero_usage_observations": 1
+  },
+  "features": [
+    "Usage_kWh",
+    "Lagging_Current_Reactive_Power_kVarh"
+  ],
+  "train_rows": 17376,
+  "test_rows": 17664,
+  "split_date": "2018-07-01",
+  "k_comparison": {
+    "2": {
+      "silhouette_train_sample": 0.7284,
+      "inertia_train": 8546.87
+    },
+    "3": {
+      "silhouette_train_sample": 0.6935,
+      "inertia_train": 4516.12
+    },
+    "4": {
+      "silhouette_train_sample": 0.6511,
+      "inertia_train": 3395.7
+    }
+  },
+  "selected_k": 3,
+  "centers": [
+    [
+      7.4287,
+      2.9754
+    ],
+    [
+      57.512,
+      23.5947
+    ],
+    [
+      97.2328,
+      46.775
+    ]
+  ],
+  "train_shares_pct": [
+    65.182,
+    21.933,
+    12.886
+  ],
+  "test_shares_pct": [
+    67.584,
+    22.022,
+    10.394
+  ],
+  "stability_ari": 0.99389,
+  "near_boundary_test_count": 585,
+  "near_boundary_test_pct": 3.312,
+  "near_boundary_example": {
+    "timestamp": "2018-07-02 08:15:00",
+    "usage_kwh": 18.61,
+    "reactive_kvarh": 18.22,
+    "mode": "Низкая нагрузка"
+  },
+  "hourly_profile": {
+    "Weekday": [
+      8.249,
+      6.141,
+      4.409,
+      4.344,
+      4.271,
+      4.257,
+      4.328,
+      4.769,
+      45.493,
+      71.423,
+      67.641,
+      69.326,
+      22.522,
+      47.344,
+      67.993,
+      67.054,
+      68.033,
+      57.95,
+      43.672,
+      51.027,
+      50.022,
+      17.169,
+      10.174,
+      9.383
+    ],
+    "Weekend": [
+      6.918,
+      5.901,
+      4.477,
+      4.393,
+      4.407,
+      4.217,
+      3.963,
+      3.832,
+      18.159,
+      26.25,
+      26.346,
+      26.409,
+      8.27,
+      18.129,
+      26.446,
+      26.986,
+      25.099,
+      8.405,
+      6.291,
+      6.039,
+      5.994,
+      5.266,
+      4.857,
+      4.522
+    ]
+  },
+  "test_weekend_share_by_mode": [
+    0.3748,
+    0.1216,
+    0.0768
+  ],
+  "demo": {
+    "timestamp": "2018-07-01 00:00:00",
+    "usage_kwh": 2.88,
+    "reactive_kvarh": 3.92,
+    "mode": "Низкая нагрузка",
+    "invalid_input_error": "Отсутствуют признаки: Lagging_Current_Reactive_Power_kVarh"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.9.4",
+    "scipy": "1.13.1",
+    "sklearn": "1.6.1",
+    "joblib": "1.5.3"
+  }
+}
